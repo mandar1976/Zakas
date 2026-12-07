@@ -1,0 +1,33 @@
+services:
+  - type: web
+    name: swadista-masala-co
+    runtime: node
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: npx tsx server.ts
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: "3000"
+      - key: SQL_HOST
+        sync: false
+      - key: SQL_PORT
+        value: "5432"
+      - key: SQL_USER
+        sync: false
+      - key: SQL_PASSWORD
+        sync: false
+      - key: SQL_DB_NAME
+        sync: false
+      - key: SQL_SSL
+        value: "true"
+      - key: ADMIN_PASSCODE
+        sync: false
+      - key: RAZORPAY_KEY_ID
+        sync: false
+      - key: RAZORPAY_KEY_SECRET
+        sync: false
+      - key: WHATSAPP_NUMBER
+        value: "919819046555"

@@ -1,0 +1,6 @@
+{
+  "name": "Swadista Masala Co.",
+  "description": "Authentic Indian stone-ground masalas, single-origin whole spices, curated gift boxes, and GST-ready online storefront with English and Marathi support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
